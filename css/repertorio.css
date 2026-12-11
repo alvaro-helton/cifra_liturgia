@@ -51,6 +51,7 @@ span{
     color:white;
     margin: 0.1px;
     padding: 0px;
+    white-space: pre-wrap; /*pre-wrap mantém espaços e quebras de linha[...] isso vai permitir substituir os traços brancos entre as cifras por espaços*/
 }
 p{
     padding: 0px;
