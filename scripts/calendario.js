@@ -1,8 +1,6 @@
 function calendar(){
     let mes = (calendario).value;
 
-    console.log("O mês escolhido foi: " + mes)
-
     if(mes == "fevereiro"){
         document.getElementById("container1").innerHTML =  
 
@@ -14,7 +12,16 @@ function calendar(){
             <div class="cifraliturgia" id="cifraliturgia">
                 <h1>cifraliturgia</h1>
             <div class="anoemes">
-                <h2><span id="ano">2026</span><span> | </span><span>Fevereiro</span>
+                
+            <h2><span>2026</span>
+
+                <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Fevereiro</span>
 
 
                     <select onchange="calendar()" name="calendario" id="calendario">
@@ -127,7 +134,16 @@ function calendar(){
             <div class="cifraliturgia"; id="cifraliturgia">
                 <h1>cifraliturgia</h1>
             <div class="anoemes">
-                <h2><span id="ano">2026</span><span> | </span><span>Março</span>
+                
+            <h2><span>2026</span>
+            
+                <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Março</span>
                      <select onchange="calendar()" name="calendario" id="calendario">
                         <option value=""></option>
                         <option value="fevereiro">Fevereiro</option>
@@ -239,7 +255,16 @@ function calendar(){
             <div class="cifraliturgia"; id="cifraliturgia">
                 <h1>cifraliturgia</h1>
             <div class="anoemes">
-                <h2><span id="ano">2026</span><span> | </span><span>Abril</span>
+                
+            <h2><span>2026</span>
+            
+                <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Abril</span>
 
                      <select onchange="calendar()" name="calendario" id="calendario">
                         <option value=""></option>
@@ -352,7 +377,16 @@ function calendar(){
             <div class="cifraliturgia"; id="cifraliturgia">
                 <h1>cifraliturgia</h1>
             <div class="anoemes">
-                <h2><span id="ano">2026</span><span> | </span><span>Maio</span>
+                
+            <h2><span>2026</span>
+            
+                <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Maio</span>
 
                      <select onchange="calendar()" name="calendario" id="calendario">
                         <option value=""></option>
@@ -474,7 +508,16 @@ function calendar(){
             <div class="cifraliturgia"; id="cifraliturgia">
                 <h1>cifraliturgia</h1>
             <div class="anoemes">
-                <h2><span id="ano">2026</span><span> | </span><span>Novembro</span>
+                
+            <h2><span>2026</span>
+            
+                <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Novembro</span>
                      <select onchange="calendar()" name="calendario" id="calendario">
                         <option value=""></option>
                         <option value="fevereiro">Fevereiro</option>
@@ -576,7 +619,7 @@ function calendar(){
   
     }
 
-    else if (mes == "dezembro"){
+    else if (mes == "dezembro" || ano == "2026"){
         document.getElementById("container1").innerHTML =   
 
         `<div id="container1" class="container1">
@@ -586,7 +629,16 @@ function calendar(){
             <div class="cifraliturgia"; id="cifraliturgia">
                 <h1>cifraliturgia</h1>
             <div class="anoemes">
-                <h2><span id="ano">2026</span><span> | </span><span>Dezembro</span>
+                
+            <h2><span>2026</span>
+
+                    <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Dezembro</span>
                      <select onchange="calendar()" name="calendario" id="calendario">
                         <option value=""></option>
                         <option value="fevereiro">Fevereiro</option>
@@ -686,6 +738,133 @@ function calendar(){
     </div> <!--Fecha container1-->
     `
     }
+ else if(mes == "janeiro" || ano == "2027"){
+        document.getElementById("container1").innerHTML =  
 
+
+        `<div id="container1" class="container1">
+
+        <div class="container2">
+
+            <div class="cifraliturgia"; id="cifraliturgia">
+                <h1>cifraliturgia</h1>
+            <div class="anoemes">
+
+                <h2>
+                    
+                    <span>2027</span>
+
+                    <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                         <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Janeiro</span>
+
+                     <select onchange="calendar2027()" name="calendario" id="calendario">
+                        <option value=""></option>
+                        <option value="janeiro">Janeiro</option>     
+                    </select> 
+
+                </h2>
+               
+                
+            </div>
+          
+
+            <div class="container3">
+
+                <div class="diasmes">
+                    <table class="table">
+                        <thead>                
+                
+                            <tr> <!--Linha dos dias da semana do calendário-->
+                                <th>DOM</th>
+                                <th>SEG</th>
+                                <th>TER</th>
+                                <th>QUA</th>
+                                <th>QUI</th>
+                                <th>SEX</th>
+                                <th>SAB</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td><a class="proxmes" href="#">27</a></td>
+                                <td><a class="proxmes" href="#">28</a></td>
+                                <td><a class="proxmes" href="#">29</a></td>
+                                <td><a class="proxmes" href="#">30</a></td>
+                                <td><a class="proxmes" href="#">31</a></td>
+                                <td><a class="dia-ativo" href="repertorios/maria_mae_de_deus/maria_mae_de_deus_b_entrada.html" title="Santa Maria, Mãe de Deus">1</a></td>
+                                <td><a class="dia" href="#">2</a></td>
+                            </tr>
+                             <tr>
+                                <td><a class="dia-ativo" href="repertorios/epifania_do_senhor/epifania_do_senhor_b_entrada.html" title="Epifania do Senhor">3</a></td>
+                                <td><a class="dia" href="#">4</a></td>
+                                <td><a class="dia" href="#">5</a></td>
+                                <td><a class="dia" href="#">6</a></td>
+                                <td><a class="dia" href="#">7</a></td>
+                                <td><a class="dia" href="#">8</a></td>
+                                <td><a class="dia" href="#">9</a></td>
+                            </tr>
+                             <tr>
+                                <td><a class="dia" href="#">10</a></td>
+                                <td><a class="dia" href="#">1</a></td>
+                                <td><a class="dia" href="#">12</a></td>
+                                <td><a class="dia" href="#">13</a></td>
+                                <td><a class="dia" href="#">14</a></td>
+                                <td><a class="dia" href="#">15</a></td>
+                                <td><a class="dia" href="#">16</a></td>
+                            </tr>
+                             <tr>
+                                <td><a class="dia" href="#">17</a></td>
+                                <td><a class="dia" href="#">18</a></td>
+                                <td><a class="dia" href="#">19</a></td>
+                                <td><a class="dia" href="#">20</a></td>
+                                <td><a class="dia" href="#">21</a></td>
+                                <td><a class="dia" href="#">22</a></td>
+                                <td><a class="dia" href="#">23</a></td>
+                            </tr>
+                            <tr>
+                                <td><a class="dia" href="#">24</a></td>
+                                <td><a class="dia" href="#">25</a></td>
+                                <td><a class="dia" href="#">26</a></td>
+                                <td><a class="dia" href="#">27</a></td>
+                                <td><a class="dia" href="#">28</a></td>
+                                <td><a class="dia" href="#">29</a></td>
+                                <td><a class="dia" href="#">30</a></td>
+                            </tr>
+                             <tr>
+                                <td><a class="dia" href="#">31</a></td>
+                                <td><a class="proxmes" href="#">1</a></td>
+                                <td><a class="proxmes" href="#">2</a></td>
+                                <td><a class="proxmes" href="#">3</a></td>
+                                <td><a class="proxmes" href="#">4</a></td>
+                                <td><a class="proxmes" href="#">5</a></td>
+                                <td><a class="proxmes" href="#">6</a></td>
+                            </tr>
+             
+                        </tbody>
+
+                    </table>
+                </div><!--Fecha div diasmes-->
+            </div><!--Fecha container3-->
+            
+            <footer>
+                <div class="footer">
+                    <p>
+                        Cifra Liturgia - 2026
+                        <br>
+                        alvarohelton@gmail.com
+                    </p>
+                </div>
+            </footer>                           
+        </div><!--Fecha container2-->
+    </div> <!--Fecha container1-->
+     `   
+    }  
 
 }
