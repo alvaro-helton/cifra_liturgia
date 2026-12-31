@@ -7,6 +7,8 @@
      <link rel="shortcut icon" href="img/logotipo_cifraliturgia (1).png">
      <link rel="stylesheet" href="css/style.css"/>
      <script src="scripts/calendario.js"></script>
+     <script src="scripts/calendario_2027.js"></script>
+     
     <style>
         @font-face{
             font-family: PlaywriteUSModern;
@@ -21,7 +23,15 @@
             <div class="cifraliturgia"; id="cifraliturgia">
                 <h1>cifraliturgia</h1>
             <div class="anoemes">
-                <h2><span id="ano">2026</span><span> | </span><span>Dezembro</span>
+                <h2><span>2026</span>
+
+                    <select onchange="calendar2027()" name="anoCalendario" id="anoCalendario">
+                        <option value=""></option>
+                        <option value="2026">2026</option>
+                        <option value="2027">2027</option>     
+                    </select> 
+                    
+                    <span>Dezembro</span>
                      <select onchange="calendar()" name="calendario" id="calendario">
                         <option value=""></option>
                         <option value="fevereiro">Fevereiro</option>
