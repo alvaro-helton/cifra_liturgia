@@ -113,7 +113,7 @@ function calendar(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>
@@ -233,7 +233,7 @@ function calendar(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>
@@ -355,7 +355,7 @@ function calendar(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>
@@ -487,7 +487,7 @@ function calendar(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>
@@ -607,7 +607,7 @@ function calendar(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>
@@ -728,7 +728,7 @@ function calendar(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>
@@ -856,7 +856,7 @@ function calendar(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>

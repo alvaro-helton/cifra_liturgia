@@ -111,7 +111,7 @@ function calendar2027(){
                 <footer>
                     <div class="footer">
                         <p>
-                            Cifra Liturgia - 2026
+                            Cifra Liturgia - 2027
                             <br>
                             alvarohelton@gmail.com
                         </p>
@@ -240,7 +240,7 @@ function calendar2027(){
             <footer>
                 <div class="footer">
                     <p>
-                        Cifra Liturgia - 2026
+                        Cifra Liturgia - 2027
                         <br>
                         alvarohelton@gmail.com
                     </p>
